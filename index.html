@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K6P9VLNK');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Supraflux Desentupidora e Dedetizadora | Goiânia, Anápolis e Caldas Novas</title>
+<meta name="description" content="Desentupimento e dedetização rápidos e garantidos em Goiânia, Anápolis, Caldas Novas e região. Atendimento 24h direto no WhatsApp: (62) 98263-6085.">
+<link rel="icon" href="assets/emblem.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --black:#07090a;
+    --panel:#0e130f;
+    --panel-2:#131a14;
+    --line: rgba(141,198,63,0.18);
+    --green:#8dc63f;
+    --green-bright:#b7e36a;
+    --blue:#2e8bee;
+    --blue-deep:#1a5fae;
+    --white:#f4f6f1;
+    --muted:#9aa39a;
+    --radius:14px;
+    --maxw:1180px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--black);
+    color:var(--white);
+    font-family:'Inter',sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.01em;
+    margin:0;
+    line-height:1.08;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Oswald',sans-serif;
+    font-size:13px;font-weight:600;
+    letter-spacing:0.18em;
+    color:var(--green-bright);
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;height:22px;
+    background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="%238dc63f" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/></g></svg>');
+    background-size:contain;background-repeat:no-repeat;
+  }
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:16px 26px;
+    border-radius:999px;
+    font-family:'Oswald',sans-serif;
+    font-weight:600;
+    font-size:16px;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+    border:none;
+    cursor:pointer;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,#9ed94a,#5ea823);
+    color:#08130a;
+    box-shadow:0 8px 24px rgba(141,198,63,0.28);
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(141,198,63,0.4);}
+  .btn-outline{
+    background:transparent;
+    color:var(--white);
+    border:1.5px solid rgba(244,246,241,0.28);
+  }
+  .btn-outline:hover{border-color:var(--green-bright);color:var(--green-bright);}
+  .btn svg{width:18px;height:18px;flex:none;}
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(7,9,10,0.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:12px 24px;
+    max-width:var(--maxw);margin:0 auto;
+  }
+  .brand{display:flex;align-items:center;gap:10px;}
+  .brand img{height:46px;width:auto;}
+  .brand-text{font-family:'Oswald',sans-serif;font-weight:700;font-size:20px;letter-spacing:0.02em;}
+  .brand-text span{color:var(--green-bright);}
+  .nav-links{display:flex;gap:30px;font-size:14px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;font-family:'Oswald',sans-serif;}
+  .nav-links a{color:var(--muted);transition:color .15s;}
+  .nav-links a:hover{color:var(--white);}
+  .nav-cta{display:flex;align-items:center;gap:14px;}
+  .nav-phone{font-family:'Oswald',sans-serif;font-weight:600;font-size:15px;color:var(--white);display:flex;align-items:center;gap:7px;}
+  .nav-phone svg{width:16px;height:16px;color:var(--green-bright);}
+  .burger{display:none;}
+
+  @media (max-width:880px){
+    .nav-links{display:none;}
+    .nav-phone{display:none;}
+  }
+  @media (max-width:480px){
+    .brand-text{font-size:16px;}
+    .brand img{height:36px;}
+    .nav{padding:10px 16px;}
+    .nav-cta .btn-primary{padding:12px;border-radius:50%;}
+    .nav-cta .btn-primary .btn-label{display:none;}
+    .nav-cta .btn-primary svg{width:20px;height:20px;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:64px 0 56px;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(46,139,238,0.18), transparent 60%),
+      radial-gradient(700px 460px at 10% 10%, rgba(141,198,63,0.16), transparent 55%),
+      var(--black);
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(244,246,241,0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(244,246,241,0.035) 1px, transparent 1px);
+    background-size:46px 46px;
+    mask-image:radial-gradient(700px 500px at 30% 20%, black, transparent 75%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative;
+    display:grid;
+    grid-template-columns:1.05fr 0.95fr;
+    gap:40px;
+    align-items:center;
+  }
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr;}
+  }
+  .badge-strip{
+    display:inline-flex;align-items:center;gap:9px;
+    background:rgba(141,198,63,0.1);
+    border:1px solid rgba(141,198,63,0.35);
+    color:var(--green-bright);
+    padding:7px 14px;border-radius:999px;
+    font-size:12.5px;font-weight:700;letter-spacing:0.06em;
+    text-transform:uppercase;
+    margin-bottom:22px;
+  }
+  .badge-strip .dot{width:7px;height:7px;border-radius:50%;background:var(--green-bright);box-shadow:0 0 0 3px rgba(183,227,106,0.25);}
+  .hero h1{
+    font-size:clamp(34px,5vw,58px);
+    color:var(--white);
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(100deg,var(--green-bright),var(--green) 60%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{
+    margin-top:18px;
+    font-size:17px;
+    color:var(--muted);
+    max-width:520px;
+  }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px;}
+  .hero-points{
+    margin-top:34px;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+    max-width:560px;
+  }
+  .hero-point{display:flex;flex-direction:column;gap:6px;}
+  .hero-point .num{font-family:'Oswald',sans-serif;font-weight:700;font-size:22px;color:var(--green-bright);}
+  .hero-point .lbl{font-size:12.5px;color:var(--muted);line-height:1.3;}
+
+  .hero-visual{
+    position:relative;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .hero-visual .ring{
+    position:absolute;
+    width:420px;height:420px;
+    border-radius:50%;
+    border:1px dashed rgba(141,198,63,0.3);
+    animation:spin 40s linear infinite;
+  }
+  .hero-visual .ring.r2{width:330px;height:330px;border-color:rgba(46,139,238,0.28);animation-duration:30s;animation-direction:reverse;}
+  @keyframes spin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+  .hero-visual img.emblem{
+    position:relative;
+    width:340px;
+    filter:drop-shadow(0 30px 50px rgba(0,0,0,0.55));
+  }
+  @media (max-width:980px){
+    .hero-visual{margin-top:10px;}
+    .hero-visual img.emblem{width:240px;}
+    .hero-visual .ring{width:300px;height:300px;}
+    .hero-visual .ring.r2{width:230px;height:230px;}
+  }
+  @media (max-width:520px){
+    .hero-points{grid-template-columns:1fr 1fr;}
+  }
+
+  /* ---------- TRUST STRIP ---------- */
+  .trust{
+    background:var(--panel);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:22px 0;
+  }
+  .trust .wrap{
+    display:flex;flex-wrap:wrap;
+    justify-content:space-between;
+    gap:18px;
+  }
+  .trust-item{
+    display:flex;align-items:center;gap:12px;
+    flex:1 1 220px;
+  }
+  .trust-item svg{width:26px;height:26px;color:var(--green-bright);flex:none;}
+  .trust-item .t1{font-family:'Oswald',sans-serif;font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:0.02em;}
+  .trust-item .t2{font-size:12.5px;color:var(--muted);}
+
+  /* ---------- SECTION GENERIC ---------- */
+  section{padding:84px 0;}
+  .sec-head{max-width:640px;margin-bottom:48px;}
+  .sec-head h2{font-size:clamp(28px,4vw,40px);}
+  .sec-head p{color:var(--muted);margin-top:14px;font-size:16px;}
+
+  /* ---------- SERVICES ---------- */
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+  }
+  @media (max-width:880px){.services-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.services-grid{grid-template-columns:1fr;}}
+
+  .service-card{
+    position:relative;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:26px 22px 24px;
+    transition:transform .2s ease, border-color .2s ease, background .2s ease;
+  }
+  .service-card:hover{
+    transform:translateY(-4px);
+    border-color:rgba(141,198,63,0.5);
+    background:var(--panel-2);
+  }
+  .service-card .icon-wrap{
+    width:78px;height:78px;border-radius:50%;
+    overflow:hidden;
+    border:2px solid rgba(141,198,63,0.45);
+    margin-bottom:18px;
+  }
+  .service-card .icon-wrap img{width:100%;height:100%;object-fit:cover;}
+  .service-card h3{font-size:18px;font-weight:600;margin-bottom:8px;}
+  .service-card h3 span{display:block;color:var(--green-bright);font-size:14px;letter-spacing:0.04em;}
+  .service-card p{font-size:14px;color:var(--muted);margin:0 0 18px;}
+  .service-card .mini-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'Oswald',sans-serif;
+    font-size:13px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;
+    color:var(--white);
+  }
+  .service-card .mini-cta svg{width:15px;height:15px;color:var(--green-bright);}
+  .service-card .mini-cta:hover{color:var(--green-bright);}
+
+  /* ---------- PRAGAS ---------- */
+  .pragas{
+    background:linear-gradient(180deg, var(--panel), var(--black));
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .pragas-inner{
+    display:grid;grid-template-columns:0.85fr 1.15fr;
+    gap:50px;align-items:center;
+  }
+  @media (max-width:880px){.pragas-inner{grid-template-columns:1fr;}}
+  .pragas-visual{display:flex;justify-content:center;}
+  .pragas-visual img{
+    width:100%;max-width:360px;
+    border-radius:var(--radius);
+    border:1px solid rgba(141,198,63,0.35);
+    box-shadow:0 20px 40px rgba(0,0,0,0.45);
+  }
+  .pragas-list{
+    display:grid;grid-template-columns:repeat(2,1fr);
+    gap:12px 22px;
+    margin-top:26px;
+  }
+  .pragas-list div{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Oswald',sans-serif;font-size:14.5px;font-weight:500;
+    letter-spacing:0.01em;
+    padding:10px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .pragas-list svg{width:18px;height:18px;color:var(--green-bright);flex:none;}
+
+  /* ---------- REGIONS ---------- */
+  .regions-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:16px;
+  }
+  @media (max-width:880px){.regions-grid{grid-template-columns:repeat(2,1fr);}}
+  .region-card{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:22px 20px;
+    text-align:left;
+  }
+  .region-card.main{
+    background:linear-gradient(135deg, rgba(141,198,63,0.14), rgba(46,139,238,0.08));
+    border-color:rgba(141,198,63,0.4);
+  }
+  .region-card h4{font-size:16px;font-weight:600;margin-bottom:6px;}
+  .region-card p{margin:0;font-size:13px;color:var(--muted);}
+  .region-card .pin{width:20px;height:20px;color:var(--green-bright);margin-bottom:10px;}
+
+  /* ---------- ABOUT / STATS ---------- */
+  .about{
+    display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;
+  }
+  @media (max-width:880px){.about{grid-template-columns:1fr;}}
+  .about p{color:var(--muted);font-size:16px;margin-top:16px;}
+  .about-points{margin-top:22px;display:flex;flex-direction:column;gap:14px;}
+  .about-points div{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:var(--white);}
+  .about-points svg{width:19px;height:19px;color:var(--green-bright);flex:none;margin-top:2px;}
+  .stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .stat-card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px 20px;text-align:left;
+  }
+  .stat-card .n{font-family:'Oswald',sans-serif;font-weight:700;font-size:36px;color:var(--green-bright);}
+  .stat-card .l{font-size:12.5px;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:0.04em;}
+
+  /* ---------- CTA BAND ---------- */
+  .cta-band{
+    position:relative;
+    background:linear-gradient(120deg,#0d2913,#0a1a2b);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    text-align:center;
+    overflow:hidden;
+  }
+  .cta-band::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(500px 260px at 50% 0%, rgba(141,198,63,0.18), transparent 70%);
+  }
+  .cta-band .wrap{position:relative;}
+  .cta-band h2{font-size:clamp(26px,4vw,38px);}
+  .cta-band p{color:var(--muted);margin:14px auto 30px;max-width:480px;}
+
+  /* ---------- FOOTER ---------- */
+  footer{padding:54px 0 26px;background:var(--black);}
+  .footer-grid{
+    display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;
+    padding-bottom:36px;border-bottom:1px solid var(--line);
+  }
+  @media (max-width:780px){.footer-grid{grid-template-columns:1fr;gap:30px;}}
+  .footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
+  .footer-brand img{height:38px;}
+  .footer-brand span{font-family:'Oswald',sans-serif;font-weight:700;font-size:18px;}
+  footer p{color:var(--muted);font-size:14px;}
+  footer h5{font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:var(--green-bright);margin-bottom:14px;}
+  footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;}
+  footer ul a{color:var(--muted);font-size:14px;transition:color .15s;}
+  footer ul a:hover{color:var(--white);}
+  .foot-bottom{
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+    padding-top:22px;font-size:12.5px;color:var(--muted);
+  }
+
+  /* ---------- FLOATING WHATSAPP ---------- */
+  .float-wa{
+    position:fixed;right:20px;bottom:22px;z-index:200;
+    display:flex;align-items:center;gap:10px;
+    background:#25d366;color:#08130a;
+    padding:14px 18px;border-radius:999px;
+    font-family:'Oswald',sans-serif;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:0.03em;
+    box-shadow:0 10px 26px rgba(0,0,0,0.45);
+    animation:pulse 2.6s ease-in-out infinite;
+  }
+  .float-wa svg{width:22px;height:22px;}
+  @keyframes pulse{
+    0%,100%{box-shadow:0 10px 26px rgba(0,0,0,0.45), 0 0 0 0 rgba(37,211,102,0.45);}
+    50%{box-shadow:0 10px 26px rgba(0,0,0,0.45), 0 0 0 10px rgba(37,211,102,0);}
+  }
+  @media (max-width:560px){
+    .float-wa span{display:none;}
+    .float-wa{padding:14px;}
+  }
+
+  /* ---------- GALLERY (real photos) ---------- */
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+  }
+  @media (max-width:880px){.gallery-grid{grid-template-columns:1fr;}}
+  .gallery-card{
+    position:relative;
+    border-radius:var(--radius);
+    overflow:hidden;
+    border:1px solid var(--line);
+    aspect-ratio:4/5;
+    background:var(--panel);
+  }
+  .gallery-card img{
+    width:100%;height:100%;object-fit:cover;
+    display:block;
+    transition:transform .5s ease;
+  }
+  .gallery-card:hover img{transform:scale(1.06);}
+  .gallery-card::after{
+    content:"";
+    position:absolute;inset:0;
+    background:linear-gradient(180deg, transparent 45%, rgba(7,9,10,0.92) 100%);
+  }
+  .gallery-cap{
+    position:absolute;left:0;right:0;bottom:0;
+    padding:18px;z-index:2;
+  }
+  .gallery-cap .t1{font-family:'Oswald',sans-serif;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:0.02em;color:var(--white);}
+  .gallery-cap .t2{font-size:12.5px;color:var(--muted);margin-top:3px;}
+  .gallery-note{
+    margin-top:18px;font-size:12.5px;color:var(--muted);
+  }
+  .fleet-feature{
+    margin-top:18px;
+    position:relative;
+    border-radius:var(--radius);
+    overflow:hidden;
+    border:1px solid rgba(141,198,63,0.35);
+    background:#000;
+  }
+  .fleet-feature img{
+    width:100%;height:auto;display:block;
+  }
+
+  .about-photo{
+    border-radius:var(--radius);
+    overflow:hidden;
+    border:1px solid var(--line);
+    margin-bottom:18px;
+    aspect-ratio:16/9;
+  }
+  .about-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+
+  .reveal{opacity:1;transform:none;}
+  .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .js .reveal.in{opacity:1;transform:translateY(0);}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6P9VLNK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+<header>
+  <div class="nav">
+    <a href="#topo" class="brand">
+      <img src="assets/emblem.png" alt="Supraflux">
+      <span class="brand-text">SUPRA<span>FLUX</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#servicos">Serviços</a>
+      <a href="#pragas">Dedetização</a>
+      <a href="#regioes">Áreas atendidas</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+5562982636085">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (62) 98263-6085
+      </a>
+      <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20eu%20vim%20pelo%20site%20da%20Supraflux%20e%20quero%20um%20or%C3%A7amento.">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.95 8.95 0 0 0-7.75 13.41L3 21l3.71-1.27a8.93 8.93 0 0 0 5.34 1.74h0a8.95 8.95 0 0 0 6.34-15.15h.21Zm-5.55 13.7h0a7.43 7.43 0 0 1-3.79-1.04l-.27-.16-2.82.93.94-2.75-.18-.28a7.45 7.45 0 1 1 13.84-3.94 7.39 7.39 0 0 1-7.72 7.24Zm4.08-5.57c-.22-.11-1.32-.65-1.53-.73s-.35-.11-.5.11-.58.73-.71.88-.26.16-.48.05a6.07 6.07 0 0 1-1.79-1.1 6.7 6.7 0 0 1-1.24-1.54c-.13-.22 0-.34.1-.45s.22-.26.33-.39a1.5 1.5 0 0 0 .22-.37.4.4 0 0 0 0-.39c-.05-.11-.5-1.21-.69-1.66s-.37-.38-.5-.38-.27 0-.42 0a.81.81 0 0 0-.59.27 2.46 2.46 0 0 0-.77 1.84 4.3 4.3 0 0 0 .9 2.27 9.84 9.84 0 0 0 3.78 3.34c.53.23.94.36 1.26.46a3 3 0 0 0 1.39.09 2.27 2.27 0 0 0 1.49-1.05 1.85 1.85 0 0 0 .13-1.05c-.05-.1-.2-.16-.42-.27Z"/></svg>
+        <span class="btn-label">Chamar no WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="topo">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-strip"><span class="dot"></span>Atendimento rápido • 24 horas</div>
+        <h1>Desentupimento e dedetização<br><em>sem complicação,</em> direto no WhatsApp.</h1>
+        <p class="lead">A Supraflux resolve entupimentos, limpa caixas de gordura e água, e elimina pragas com equipe própria e visita rápida. Atendemos Goiânia, Anápolis, Caldas Novas e outras regiões de Goiás.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20eu%20vim%20pelo%20site%20da%20Supraflux%20e%20quero%20um%20or%C3%A7amento%20gratuito.">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.95 8.95 0 0 0-7.75 13.41L3 21l3.71-1.27a8.93 8.93 0 0 0 5.34 1.74h0a8.95 8.95 0 0 0 6.34-15.15h.21Zm-5.55 13.7h0a7.43 7.43 0 0 1-3.79-1.04l-.27-.16-2.82.93.94-2.75-.18-.28a7.45 7.45 0 1 1 13.84-3.94 7.39 7.39 0 0 1-7.72 7.24Zm4.08-5.57c-.22-.11-1.32-.65-1.53-.73s-.35-.11-.5.11-.58.73-.71.88-.26.16-.48.05a6.07 6.07 0 0 1-1.79-1.1 6.7 6.7 0 0 1-1.24-1.54c-.13-.22 0-.34.1-.45s.22-.26.33-.39a1.5 1.5 0 0 0 .22-.37.4.4 0 0 0 0-.39c-.05-.11-.5-1.21-.69-1.66s-.37-.38-.5-.38-.27 0-.42 0a.81.81 0 0 0-.59.27 2.46 2.46 0 0 0-.77 1.84 4.3 4.3 0 0 0 .9 2.27 9.84 9.84 0 0 0 3.78 3.34c.53.23.94.36 1.26.46a3 3 0 0 0 1.39.09 2.27 2.27 0 0 0 1.49-1.05 1.85 1.85 0 0 0 .13-1.05c-.05-.1-.2-.16-.42-.27Z"/></svg>
+            Solicitar orçamento grátis
+          </a>
+          <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+        </div>
+        <div class="hero-points">
+          <div class="hero-point"><div class="num">24h</div><div class="lbl">Plantão todos os dias, inclusive fins de semana</div></div>
+          <div class="hero-point"><div class="num">100%</div><div class="lbl">Orçamento gratuito antes de qualquer serviço</div></div>
+          <div class="hero-point"><div class="num">3+</div><div class="lbl">Cidades atendidas em Goiás</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="ring"></div>
+        <div class="ring r2"></div>
+        <img class="emblem" src="assets/emblem.png" alt="Supraflux - Desentupidora e Dedetizadora">
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="galeria">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Atendimento de verdade</div>
+        <h2>Equipe pronta pra resolver</h2>
+        <p>Profissionais equipados e veículo de atendimento prontos pra sair assim que você chama no WhatsApp.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-card reveal">
+          <img src="assets/tecnico_desentupimento.jpg" alt="Técnico Supraflux realizando desentupimento" loading="lazy">
+          <div class="gallery-cap"><div class="t1">Desentupimento</div><div class="t2">Equipamento profissional para qualquer ocorrência</div></div>
+        </div>
+        <div class="gallery-card reveal">
+          <img src="https://images.pexels.com/photos/19789837/pexels-photo-19789837.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Aplicação de dedetização" loading="lazy">
+          <div class="gallery-cap"><div class="t1">Dedetização</div><div class="t2">Aplicação segura e eficaz contra pragas</div></div>
+        </div>
+      </div>
+      <div class="fleet-feature reveal">
+        <img src="assets/caminhao.jpg" alt="Caminhão Supraflux - desentupidora e dedetizadora" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11Z"/></svg>
+        <div><div class="t1">Orçamento na hora</div><div class="t2">Sem compromisso, direto pelo WhatsApp</div></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        <div><div class="t1">Atendimento rápido</div><div class="t2">Equipe se desloca até você</div></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+        <div><div class="t1">Garantia de resultado</div><div class="t2">Compromisso com qualidade real</div></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.65-9.5 9-9.5 9Z"/></svg>
+        <div><div class="t1">Atendemos toda Goiás</div><div class="t2">Goiânia, Anápolis, Caldas Novas e região</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="servicos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">O que fazemos</div>
+        <h2>Nossos serviços</h2>
+        <p>Soluções completas em encanamento e controle de pragas, com equipe própria e equipamentos adequados para cada tipo de ocorrência.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="icon-wrap"><img src="assets/icon_pia.png" alt="Desentupimento de pia"></div>
+          <h3>Desentupimento<span>de pia</span></h3>
+          <p>Pia entupida ou escoando devagar? Desobstruímos sem quebra-quebra, com equipamento próprio.</p>
+          <a class="mini-cta" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20preciso%20de%20desentupimento%20de%20pia.">Chamar no WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="icon-wrap"><img src="assets/icon_ralos.png" alt="Desentupimento de ralos"></div>
+          <h3>Desentupimento<span>de ralos</span></h3>
+          <p>Ralo de banheiro, cozinha ou área de serviço entupido, com mau cheiro ou água parada. Resolvemos rápido.</p>
+          <a class="mini-cta" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20preciso%20de%20desentupimento%20de%20ralo.">Chamar no WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="icon-wrap"><img src="assets/icon_esgotos.png" alt="Desentupimento de esgotos"></div>
+          <h3>Desentupimento<span>de esgotos</span></h3>
+          <p>Esgoto entupido, transbordando ou com retorno de odor. Atendimento de urgência em qualquer horário.</p>
+          <a class="mini-cta" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20preciso%20de%20desentupimento%20de%20esgoto%20com%20urg%C3%AAncia.">Chamar no WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="icon-wrap"><img src="assets/icon_gordura.png" alt="Limpeza de caixa de gordura"></div>
+          <h3>Limpeza de<span>caixa de gordura</span></h3>
+          <p>Remoção completa de resíduos e gordura acumulada, evitando mau cheiro e entupimentos futuros.</p>
+          <a class="mini-cta" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20preciso%20de%20limpeza%20de%20caixa%20de%20gordura.">Chamar no WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="icon-wrap"><img src="assets/icon_agua.png" alt="Limpeza de caixa de água"></div>
+          <h3>Limpeza de<span>caixa d'água</span></h3>
+          <p>Higienização completa da caixa d'água para garantir água própria para consumo e uso diário.</p>
+          <a class="mini-cta" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20preciso%20de%20limpeza%20de%20caixa%20de%20%C3%A1gua.">Chamar no WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="icon-wrap"><img src="assets/icon_dedetizacao.png" alt="Dedetização geral"></div>
+          <h3>Dedetização<span>em geral</span></h3>
+          <p>Controle de baratas, formigas, ratos, escorpiões, aranhas, cupins e pulgas, com produtos seguros.</p>
+          <a class="mini-cta" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20preciso%20de%20dedetiza%C3%A7%C3%A3o.">Chamar no WhatsApp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRAGAS -->
+  <section class="pragas" id="pragas">
+    <div class="wrap pragas-inner">
+      <div class="pragas-visual reveal">
+        <img src="assets/tecnico_dedetizacao.jpg" alt="Técnico Supraflux aplicando dedetização" loading="lazy">
+      </div>
+      <div class="reveal">
+        <div class="eyebrow">Dedetização</div>
+        <h2>Combatemos todo tipo de praga</h2>
+        <p style="color:var(--muted);margin-top:14px;max-width:480px;">Aplicação feita por profissionais, com produtos registrados e foco em eliminar o problema na origem — não só nos sintomas.</p>
+        <div class="pragas-list">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Baratas</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Formigas</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Ratos</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Escorpiões</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Aranhas</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Cupins</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Pulgas</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>E muito mais</div>
+        </div>
+        <a class="btn btn-primary" style="margin-top:28px;" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20quero%20agendar%20uma%20dedetiza%C3%A7%C3%A3o.">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.95 8.95 0 0 0-7.75 13.41L3 21l3.71-1.27a8.93 8.93 0 0 0 5.34 1.74h0a8.95 8.95 0 0 0 6.34-15.15h.21Z"/></svg>
+          Agendar dedetização
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGIONS -->
+  <section id="regioes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Onde atendemos</div>
+        <h2>Cobrimos toda a região</h2>
+        <p>Nossas equipes se deslocam até você. Atendimento 100% combinado pelo WhatsApp.</p>
+      </div>
+      <div class="regions-grid">
+        <div class="region-card main reveal">
+          <svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.65-9.5 9-9.5 9Z"/></svg>
+          <h4>Goiânia</h4>
+          <p>Todas as regiões e setores</p>
+        </div>
+        <div class="region-card reveal">
+          <svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.65-9.5 9-9.5 9Z"/></svg>
+          <h4>Anápolis</h4>
+          <p>Atendimento completo</p>
+        </div>
+        <div class="region-card reveal">
+          <svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.65-9.5 9-9.5 9Z"/></svg>
+          <h4>Caldas Novas</h4>
+          <p>Residências, pousadas e hotéis</p>
+        </div>
+        <div class="region-card reveal">
+          <svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.65-9.5 9-9.5 9Z"/></svg>
+          <h4>Região e interior de GO</h4>
+          <p>Consulte disponibilidade</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="sobre">
+    <div class="wrap about">
+      <div class="reveal">
+        <div class="eyebrow">Por que a Supraflux</div>
+        <h2>Qualidade que flui,<br>proteção que fica.</h2>
+        <p>A Supraflux nasceu para resolver dois dos problemas mais urgentes de uma casa ou empresa: entupimentos e pragas. Trabalhamos com atendimento direto, sem burocracia — você chama no WhatsApp, explica o problema e a gente já organiza a visita.</p>
+        <div class="about-points">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Profissionais especializados em desentupimento e controle de pragas</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Atendimento rápido e confiável, com orçamento sem compromisso</div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l4 4 10-10"/></svg>Atende residências, empresas, indústrias e pousadas</div>
+        </div>
+        <a class="btn btn-outline" style="margin-top:28px;" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20quero%20saber%20mais%20sobre%20a%20Supraflux.">Falar com a Supraflux</a>
+      </div>
+      <div class="stats-grid reveal">
+        <div class="about-photo" style="grid-column:1/-1;">
+          <img src="https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Equipe técnica trabalhando" loading="lazy">
+        </div>
+        <div class="stat-card"><div class="n">24h</div><div class="l">Atendimento todos os dias</div></div>
+        <div class="stat-card"><div class="n">3+</div><div class="l">Cidades atendidas em Goiás</div></div>
+        <div class="stat-card"><div class="n">2</div><div class="l">Frentes: desentupimento e dedetização</div></div>
+        <div class="stat-card"><div class="n">100%</div><div class="l">Orçamento gratuito e sem compromisso</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Encontrou o problema? A gente resolve.</h2>
+      <p>Chame agora no WhatsApp e receba seu orçamento gratuito em poucos minutos.</p>
+      <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20eu%20vim%20pelo%20site%20da%20Supraflux%20e%20quero%20um%20or%C3%A7amento.">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.95 8.95 0 0 0-7.75 13.41L3 21l3.71-1.27a8.93 8.93 0 0 0 5.34 1.74h0a8.95 8.95 0 0 0 6.34-15.15h.21Z"/></svg>
+        Chamar no WhatsApp agora
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/emblem.png" alt="Supraflux">
+          <span>SUPRAFLUX</span>
+        </div>
+        <p>Desentupidora e dedetizadora atendendo Goiânia, Anápolis, Caldas Novas e região, com atendimento rápido direto pelo WhatsApp.</p>
+      </div>
+      <div>
+        <h5>Contato</h5>
+        <ul>
+          <li><a href="tel:+5562982636085">(62) 98263-6085</a></li>
+          <li><a target="_blank" rel="noopener" href="https://wa.me/5562982636085">WhatsApp</a></li>
+          <li><a href="mailto:supraflux0@gmail.com">supraflux0@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Atendimento</h5>
+        <ul>
+          <li>Goiânia e região</li>
+          <li>Anápolis</li>
+          <li>Caldas Novas</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Supraflux Desentupidora e Dedetizadora. Todos os direitos reservados.</span>
+      <span>Qualidade que flui, proteção que fica.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" target="_blank" rel="noopener" href="https://wa.me/5562982636085?text=Oi%2C%20eu%20vim%20pelo%20site%20da%20Supraflux%20e%20quero%20um%20or%C3%A7amento.">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.95 8.95 0 0 0-7.75 13.41L3 21l3.71-1.27a8.93 8.93 0 0 0 5.34 1.74h0a8.95 8.95 0 0 0 6.34-15.15h.21Zm-5.55 13.7h0a7.43 7.43 0 0 1-3.79-1.04l-.27-.16-2.82.93.94-2.75-.18-.28a7.45 7.45 0 1 1 13.84-3.94 7.39 7.39 0 0 1-7.72 7.24Zm4.08-5.57c-.22-.11-1.32-.65-1.53-.73s-.35-.11-.5.11-.58.73-.71.88-.26.16-.48.05a6.07 6.07 0 0 1-1.79-1.1 6.7 6.7 0 0 1-1.24-1.54c-.13-.22 0-.34.1-.45s.22-.26.33-.39a1.5 1.5 0 0 0 .22-.37.4.4 0 0 0 0-.39c-.05-.11-.5-1.21-.69-1.66s-.37-.38-.5-.38-.27 0-.42 0a.81.81 0 0 0-.59.27 2.46 2.46 0 0 0-.77 1.84 4.3 4.3 0 0 0 .9 2.27 9.84 9.84 0 0 0 3.78 3.34c.53.23.94.36 1.26.46a3 3 0 0 0 1.39.09 2.27 2.27 0 0 0 1.49-1.05 1.85 1.85 0 0 0 .13-1.05c-.05-.1-.2-.16-.42-.27Z"/></svg>
+  <span>Fale conosco</span>
+</a>
+
+<script>
+  document.documentElement.classList.add('js');
+  // Reveal on scroll
+  const items = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:0.12});
+  items.forEach(i=>{
+    io.observe(i);
+    setTimeout(()=>i.classList.add('in'), 2500);
+  });
+
+</script>
+
+</body>
+</html>
